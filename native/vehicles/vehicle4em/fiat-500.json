@@ -1,0 +1,36 @@
+{
+  "vehicle": "Fiat 500 Vehicle4em",
+  "source_kind": "vehicle_cad",
+  "reference": "Freschi, Giaccone, Cirimele and Solimene, Vehicle4em (MIT), https://github.com/cadema-PoliTO/vehicle4em",
+  "source_sha256": "de4bc128f2a71583c02a5b6456903508787cb1bc765e703300d4c6c3ca654293",
+  "length_scale": 0.001,
+  "scale_note": "The file declares metres for coordinates numerically consistent with millimetres. The corrected B-rep is about 3555 mm long with 2292 mm between the wheel centres. Fiat documents 3546 mm and 2300 mm.",
+  "origin_mm": [-45, -877.1, -89.9],
+  "axes": {
+    "right": [-1, 0, 0],
+    "forward": [0, 0, 1],
+    "up": [0, 1, 0]
+  },
+  "allow_partial_mesh": true,
+  "pivots_mm": {
+    "Wheel_FL": [-722.1, 1146.3, 309.1],
+    "Wheel_FR": [722.1, 1146.3, 309.1],
+    "Wheel_RL": [-722.1, -1146.2, 309.1],
+    "Wheel_RR": [722.1, -1146.2, 309.1]
+  },
+  "slots": {
+    "BodyCore": ["0:1:1:1/0:1:1:1:15"],
+    "Windshield": ["0:1:1:1/0:1:1:1:6"],
+    "RearWindow": ["0:1:1:1/0:1:1:1:3"],
+    "WindowDoor_L": ["0:1:1:1/0:1:1:1:2"],
+    "WindowDoor_R": ["0:1:1:1/0:1:1:1:5"],
+    "WindowQuarter_L": ["0:1:1:1/0:1:1:1:4"],
+    "WindowQuarter_R": ["0:1:1:1/0:1:1:1:1"],
+    "Wheel_FL": ["0:1:1:1/0:1:1:1:7", "0:1:1:1/0:1:1:1:8"],
+    "Wheel_FR": ["0:1:1:1/0:1:1:1:13", "0:1:1:1/0:1:1:1:14"],
+    "Wheel_RL": ["0:1:1:1/0:1:1:1:11", "0:1:1:1/0:1:1:1:12"],
+    "Wheel_RR": ["0:1:1:1/0:1:1:1:9", "0:1:1:1/0:1:1:1:10"],
+    "RearInsert_L": ["0:1:1:1/0:1:1:1:16"],
+    "RearInsert_R": ["0:1:1:1/0:1:1:1:17"]
+  }
+}

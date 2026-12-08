@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "routes": [
+    {
+      "id": "dn7c_full",
+      "land_cover": {
+        "base": "res://assets/world/terrain-scans/dn7c-land-cover",
+        "habitat": "res://assets/world/terrain-scans/balea-alpine-cover"
+      },
+      "name": "Transfăgărășan · DN7C",
+      "region": "Bascov – Cârțișoara · România",
+      "kind": "road",
+      "centerline_csv": "res://build/DN7C/dn7c.csv",
+      "utm_zone": 35,
+      "hemisphere": "N",
+      "sector_metadata": "res://build/DN7C/sector.json",
+      "drive_asset_dir": "res://build/DN7C"
+    },
+    {
+      "id": "dn7c_balea_nord",
+      "name": "Transfăgărășan · Bâlea Nord",
+      "region": "România · Munții Făgăraș",
+      "kind": "road",
+      "show_in_atlas": false,
+      "centerline_csv": "res://build/Transfagarasan/dn7c.csv",
+      "utm_zone": 35,
+      "hemisphere": "N",
+      "sector_metadata": "res://build/Transfagarasan/sector.json",
+      "drive_asset_dir": "res://build/Transfagarasan",
+      "spawn_station_m": 2868.0
+    }
+  ]
+}

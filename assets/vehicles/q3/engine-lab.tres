@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://vehicles/engine_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"lab_125"
+label = "Diesel laborator · 125 kW"
+peak_torque_nm = 385.0
+peak_power_w = 125000.0
+torque_plateau_from_rpm = 1700.0
+torque_plateau_to_rpm = 3000.0
+boost_time_s = 0.30

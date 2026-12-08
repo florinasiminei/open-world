@@ -1,0 +1,44 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://character/appearance_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+body_model = 1
+head_width = -0.19
+face_length = -0.24
+forehead_height = 0.27
+forehead_projection = -0.17
+temple_width = -0.17
+cheekbone_height = 0.19
+cheek_volume = 0.30
+jaw_width = -0.26
+chin_width = -0.34
+chin_projection = -0.15
+eye_spacing = 0.14
+eye_size = 0.20
+eye_opening = -0.17
+eye_tilt = 0.17
+eyebrow_height = 0.13
+nose_width = -0.20
+nose_projection = 0.12
+nose_tip_height = 0.16
+mouth_width = 0.12
+lip_volume = 0.29
+iris_tint = Color(0.26, 0.18, 0.115, 1)
+hair_tint = Color(0.19, 0.10, 0.057, 1)
+hair_volume = 0.90
+body_fat = -0.11
+shoulder_width = -0.05
+torso_width = -0.18
+ribcage_depth = -0.19
+bust_volume = 0.16
+waist_width = -0.53
+hip_width = 0.09
+glute_volume = 0.40
+thigh_volume = 0.25
+leg_definition = 0.28
+muscle_definition = -0.16
+skin_tint = Color(0.63, 0.442, 0.344, 1)
+skin_profile = &"torso_reference"
+body_hair_density = 0.28

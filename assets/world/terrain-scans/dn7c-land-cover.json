@@ -1,0 +1,19 @@
+{
+  "origin_utm35n": [
+    313913.0,
+    5052930.0
+  ],
+  "bounds_m": [
+    -12528.0,
+    -26928.0,
+    35952.0,
+    116016.0
+  ],
+  "resolution_m": 24.0,
+  "channels": [
+    "tree_cover",
+    "cropland",
+    "built_up"
+  ],
+  "source": "ESA WorldCover 2021 v200, CC BY 4.0, doi:10.5281/zenodo.7254221"
+}

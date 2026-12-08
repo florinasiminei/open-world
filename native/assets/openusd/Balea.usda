@@ -1,0 +1,32 @@
+#usda 1.0
+(
+    defaultPrim = "Balea"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Balea" (
+    kind = "assembly"
+)
+{
+    def Xform "Road" (
+        kind = "group"
+    )
+    {
+        custom string source = "DN7C | OpenStreetMap + Copernicus GLO-30"
+        custom string nativeAsset = "Transfagarasan/road.obj"
+        custom string collisionAuthority = "terrain revision"
+    }
+
+    def Xform "Vehicles" (
+        kind = "group"
+    )
+    {
+        def Xform "AudiQ3F3" (
+            prepend payload = @Audi-Q3-F3.usdc@</root/Q3_F3_root>
+        )
+        {
+            custom string physicsAuthority = "chrono"
+        }
+    }
+}

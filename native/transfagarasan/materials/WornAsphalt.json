@@ -1,0 +1,15 @@
+{
+  "id": "polyhaven_worn_asphalt",
+  "type": "asphalt",
+  "source": "https://polyhaven.com/a/worn_asphalt",
+  "license": "CC0-1.0",
+  "tile_metres": 2.0,
+  "resolution_px": 2048,
+  "visual_relief_metres": 0.006,
+  "maps": {
+    "albedo_srgb": "worn-asphalt-color.jpg",
+    "normal_gl_linear": "worn-asphalt-normal.jpg",
+    "roughness_linear": "worn-asphalt-roughness.jpg",
+    "height_linear": "worn-asphalt-height.png"
+  }
+}

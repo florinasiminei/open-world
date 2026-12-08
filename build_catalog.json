@@ -1,0 +1,5 @@
+[
+  {"id":"slab","label":"Foundation","slot":0,"size_m":[2.48,0.28,2.48],"color":"8b8880"},
+  {"id":"wall","label":"Wall","slot":1,"size_m":[2.48,2.70,0.23],"color":"857050"},
+  {"id":"column","label":"Column","slot":1,"size_m":[0.42,2.70,0.42],"color":"b2afa0"}
+]

@@ -1,0 +1,131 @@
+{
+  "objects": {
+    "Outer stamped liftgate skin": [
+      1.33412,
+      0.43078,
+      0.42294
+    ],
+    "Inner liftgate pressing": [
+      1.29148,
+      0.43106,
+      0.42328
+    ],
+    "Left shut face": [
+      0.1836,
+      0.43258,
+      0.42242
+    ],
+    "Right shut face": [
+      0.1836,
+      0.43258,
+      0.42242
+    ],
+    "Lower folded hem": [
+      1.00023,
+      0.17033,
+      0.03676
+    ],
+    "Left frame": [
+      0.18399,
+      0.51662,
+      0.34984
+    ],
+    "Right frame": [
+      0.18399,
+      0.51662,
+      0.34984
+    ],
+    "Heated rear window": [
+      1.32064,
+      0.52752,
+      0.36267
+    ],
+    "Heated glass element": [
+      1.28021,
+      0.05629,
+      0.0193
+    ],
+    "Heated glass element.001": [
+      1.20022,
+      0.05629,
+      0.0193
+    ],
+    "Heated glass element.002": [
+      1.10424,
+      0.05629,
+      0.0193
+    ],
+    "Spoiler and glass top header": [
+      1.17015,
+      0.15165,
+      0.04245
+    ],
+    "Wiper arm and blade": [
+      0.48196,
+      0.03297,
+      0.02294
+    ],
+    "Hinge barrel": [
+      0.049,
+      0.032,
+      0.032
+    ],
+    "Lens housing": [
+      0.40082,
+      0.07424,
+      0.07971
+    ],
+    "Polycarbonate lens": [
+      0.38461,
+      0.02811,
+      0.07627
+    ],
+    "LED perimeter light guide": [
+      0.31333,
+      0.01512,
+      0.06883
+    ],
+    "Reverse optical strip": [
+      0.22882,
+      0.01364,
+      0.03918
+    ],
+    "Hinge barrel.001": [
+      0.049,
+      0.032,
+      0.032
+    ],
+    "Lens housing.001": [
+      0.40082,
+      0.07424,
+      0.07971
+    ],
+    "Polycarbonate lens.001": [
+      0.38461,
+      0.02811,
+      0.07627
+    ],
+    "LED perimeter light guide.001": [
+      0.31333,
+      0.01512,
+      0.06883
+    ],
+    "Reverse optical strip.001": [
+      0.22882,
+      0.01364,
+      0.03918
+    ],
+    "Latch lower striker": [
+      0.048,
+      0.01921,
+      0.02497
+    ],
+    "Liftgate inner cabin trim": [
+      1.18618,
+      0.1293,
+      0.28431
+    ]
+  },
+  "hinge_test_degrees": 30,
+  "skin_test_point_travel_m": 0.4593
+}

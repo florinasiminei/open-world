@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+
+character/player/adult_female.glb
+character/player/adult_male.glb
+character/player/anatomy_female.glb
+character/player/anatomy_male.glb
+character/player/traveler.glb
+character/player/traveler_feminine.glb

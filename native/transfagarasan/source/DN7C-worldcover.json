@@ -1,0 +1,4 @@
+{
+  "land": {"resolution_m": 24, "margin_m": 9300},
+  "habitat": {"resolution_m": 10, "margin_m": 850, "station_range_m": [116300, 122750]}
+}

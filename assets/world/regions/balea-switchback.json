@@ -1,0 +1,11 @@
+{
+  "id": "balea-switchback",
+  "projected_crs": "EPSG:32635",
+  "graph": "../../../native/transfagarasan/source/DN7C-osm-3432007.json",
+  "osm_features": ["../../../native/transfagarasan/source/Balea-Lac-osm-features.json"],
+  "dem_tiles": ["Copernicus_DSM_COG_10_N45_00_E024_00_DEM.tif"],
+  "dem_source": "Copernicus WorldDEM-30 (GLO-30), EGM2008",
+  "route_node_span": [3037687181, 2496727006],
+  "corridor_radius_m": 250,
+  "landscape_radius_m": 960
+}

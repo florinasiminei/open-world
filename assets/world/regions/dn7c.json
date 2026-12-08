@@ -1,0 +1,45 @@
+{
+  "id": "dn7c",
+  "projected_crs": "EPSG:32635",
+  "osm_extract": {
+    "relation_id": 3432007,
+    "start_node_id": 343181013,
+    "end_node_ids": [693335699, 10669039228],
+    "route_refs": ["DN7C"],
+    "required_way_ids": [37339527],
+    "approach_refs": ["DN1", "DN7", "DN73C"],
+    "approach_m": 1900,
+    "approach_boxes": {
+      "north": [24.525, 45.737, 24.625, 45.782],
+      "south": [24.771, 44.871, 24.865, 44.913],
+      "curtea": [24.594, 45.104, 24.749, 45.174]
+    }
+  },
+  "graph": "../../../native/transfagarasan/source/DN7C-osm-3432007.json",
+  "osm_features": ["../../../native/transfagarasan/source/Balea-Lac-osm-features.json"],
+  "dem_tiles": ["Copernicus_DSM_COG_10_N44_00_E024_00_DEM.tif", "Copernicus_DSM_COG_10_N45_00_E024_00_DEM.tif"],
+  "dem_source": "Copernicus WorldDEM-30 (GLO-30), EGM2008",
+  "route_csv": "dn7c.csv",
+  "route_length_m": [145000, 157000],
+  "road_focus_m": [125500, 132300],
+  "alpine_focus_m": [116300, 122750],
+  "terrain_profile_focus": [
+    {"lon_lat": [24.6307, 45.3664], "radius_m": 1550},
+    {"lon_lat": [24.6136, 45.6110], "radius_m": 1600}
+  ],
+  "landscape_radius_m": 6720,
+  "gallery_way_ids": [299732757, 316683988, 316683993, 316683996],
+  "waypoints": [
+    {"label": "Bascov · DN7", "station_m": 22},
+    {"label": "Curtea de Argeș", "lon_lat": [24.67632, 45.14318]},
+    {"label": "Vidraru", "lon_lat": [24.62980, 45.36625]},
+    {"label": "Piscul Negru", "lon_lat": [24.60040, 45.55400]},
+    {"label": "Bâlea · portal sud", "tunnel_endpoint": "start", "offset_m": -110},
+    {"label": "Bâlea · serpentine nord", "tunnel_endpoint": "end", "offset_m": 280, "spawn": true},
+    {"label": "Cârțișoara · DN1", "from_end_m": 30}
+  ],
+  "min_longest_tunnel_m": 500,
+  "dn7c_landmarks": "../dn7c-landmarks.json",
+  "procedural_road_damage": true,
+  "damage_exclusions_m": [[61250, 61650]]
+}

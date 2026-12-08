@@ -1,0 +1,16 @@
+{
+  "id": "ambientcg_asphalt033",
+  "type": "asphalt",
+  "technique": "surface photogrammetry",
+  "source": "https://ambientcg.com/view?id=Asphalt033",
+  "license": "CC0-1.0",
+  "tile_metres": 2.5,
+  "resolution_px": 2048,
+  "visual_relief_metres": 0.003,
+  "maps": {
+    "albedo_srgb": "Asphalt033_2K-JPG_Color.jpg",
+    "normal_gl_linear": "Asphalt033_2K-JPG_NormalGL.jpg",
+    "roughness_linear": "Asphalt033_2K-JPG_Roughness.jpg",
+    "height_linear": "Asphalt033_2K-JPG_Displacement.jpg"
+  }
+}

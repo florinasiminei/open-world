@@ -1,0 +1,49 @@
+{
+  "objects": {
+    "Painted molded bumper cover": [
+      1.83669,
+      0.33851,
+      0.46361
+    ],
+    "Energy absorbing beam": [
+      1.66865,
+      0.28036,
+      0.16641
+    ],
+    "Lower diffuser insert": [
+      1.70972,
+      0.34298,
+      0.1489
+    ],
+    "Rear reflector": [
+      0.30665,
+      0.12549,
+      0.02
+    ],
+    "Parking sensor plug": [
+      0.016,
+      0.011,
+      0.016
+    ],
+    "Parking sensor plug.001": [
+      0.016,
+      0.011,
+      0.016
+    ],
+    "Rear reflector.001": [
+      0.30665,
+      0.12549,
+      0.02
+    ],
+    "Parking sensor plug.002": [
+      0.016,
+      0.011,
+      0.016
+    ],
+    "Parking sensor plug.003": [
+      0.016,
+      0.011,
+      0.016
+    ]
+  }
+}

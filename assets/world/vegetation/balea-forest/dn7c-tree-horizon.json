@@ -1,0 +1,19 @@
+{
+  "origin_utm35n": [
+    313913.0,
+    5052930.0
+  ],
+  "bounds_m": [
+    -12528.0,
+    -26928.0,
+    36000.0,
+    116064.0
+  ],
+  "observer_height_m": 12.0,
+  "angle_range_rad": [
+    -0.16,
+    1.26
+  ],
+  "directions": 16,
+  "source": "Copernicus GLO-30"
+}

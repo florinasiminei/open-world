@@ -1,0 +1,46 @@
+{
+  "30122ec7b59a": [
+    {"box": [0.437, 0.058, 0.569, 0.168], "category": "beton_portal_cofrat", "notes": "Fața exterioară a portalului Vidraru, beton vechi cu urme deschise de scurgere."},
+    {"box": [0.325, 0.404, 0.403, 0.481], "category": "beton_zid_vechi", "notes": "Zid lateral patinat, porțiune ferită de inscripții."},
+    {"box": [0.749, 0.860, 0.954, 0.992], "category": "asfalt_umed_uzat", "notes": "Parte vizibilă a carosabilului umed lângă ieșirea din tunel."},
+    {"box": [0.217, 0.212, 0.309, 0.361], "category": "stanca_alterata", "notes": "Rocă expusă în aripa de lângă portal, incluzând urme de vegetație."}
+  ],
+  "8c1926247fa5": [
+    {"box": [0.318, 0.553, 0.510, 0.594], "category": "beton_parapet_patinat", "notes": "Parapet de beton, pigment gri-verzui, agregate și urme de umezeală."},
+    {"box": [0.613, 0.556, 0.880, 0.598], "category": "beton_parapet_agregat", "notes": "Partea frontală rugoasă a parapetului lacului."},
+    {"box": [0.616, 0.609, 0.884, 0.661], "category": "plasa_metalica_parapet", "notes": "Plasă metalică deschisă la culoare cu betonul vechi vizibil în spate."},
+    {"box": [0.377, 0.834, 0.549, 0.866], "category": "asfalt_reparat", "notes": "Petice de pe platformă cu îmbinări între amestecuri de asfalt diferite."},
+    {"box": [0.329, 0.929, 0.534, 0.995], "category": "asfalt_agregat", "notes": "Covor uzat cu agregat expus, în fața bordurii."}
+  ],
+  "8e64ec8633be": [
+    {"box": [0.593, 0.576, 0.696, 0.714], "category": "beton_baraj_cofrat", "notes": "Porțiune însorită a ploturilor, cu dâre verticale și rost orizontal."}
+  ],
+  "ea647ccdb3d8": [
+    {"box": [0.855, 0.515, 0.974, 0.807], "category": "beton_tunel_infiltratii", "notes": "Pereți cu infiltrații, observați la lumina artificială din tunelul Bâlea."}
+  ],
+  "e9e740c63483": [
+    {"box": [0.771, 0.636, 0.883, 0.680], "category": "zidarie_piatra", "notes": "Zid de sprijin din piatră aparentă lângă portal."},
+    {"box": [0.679, 0.799, 0.884, 0.859], "category": "asfalt_uscat", "notes": "Covor uscat pe zona de intrare."},
+    {"box": [0.490, 0.642, 0.625, 0.686], "category": "beton_galerie_rostit", "notes": "Betonul galeriei cu rosturi vizibile, sub umbrire laterală."}
+  ],
+  "e83ec2cbae75": [
+    {"box": [0.207, 0.459, 0.447, 0.548], "category": "beton_viaduct_arc", "notes": "Referință de ansamblu pentru arcul și tonul viaductului, cu fundal."}
+  ],
+  "10f126d4bf2c": [
+    {"box": [0.860, 0.810, 0.979, 0.888], "category": "otel_oxidat_vidraru", "notes": "Lisă W oxidată, în lumină naturală la sudul lacului de acumulare."},
+    {"box": [0.337, 0.800, 0.501, 0.934], "category": "asfalt_peticit_vidraru", "notes": "Mijlocul benzii, cu pete de uzură și reparații superficiale."}
+  ],
+  "cf69660ae911": [
+    {"box": [0.850, 0.834, 0.996, 0.930], "category": "otel_rosu_alpin", "notes": "Lisă W cu vopsea roșie și diferențe de ton între fețele profilului."},
+    {"box": [0.705, 0.799, 0.827, 0.850], "category": "otel_alb_alpin", "notes": "Segment alb alternat cu cel roșu în curba alpină."},
+    {"box": [0.350, 0.790, 0.516, 0.940], "category": "asfalt_alpin_spalat", "notes": "Suprafață de rulare uscată de pe sectorul alpin."}
+  ],
+  "75bd628fd449": [
+    {"box": [0.363, 0.100, 0.728, 0.289], "category": "beton_galerie_tavan", "notes": "Tavan de galerie cu dâre de cofraj, rosturi și infiltrații."},
+    {"box": [0.036, 0.468, 0.118, 0.659], "category": "beton_galerie_patinat", "notes": "Perete lateral cu rosturi orizontale și patină de umezeală."},
+    {"box": [0.820, 0.683, 0.872, 0.784], "category": "marcaj_protectie_stalp", "notes": "Benzi galben-negru vechi pe stâlpul deschis al galeriei."}
+  ],
+  "38fdbae2f1e4": [
+    {"box": [0.870, 0.822, 0.970, 0.894], "category": "beton_baza_parapet_baraj", "notes": "Panou de bază al parapetului lacului în lumină directă."}
+  ]
+}

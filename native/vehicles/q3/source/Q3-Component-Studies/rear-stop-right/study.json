@@ -1,0 +1,44 @@
+{
+  "objects": {
+    "Liftgate Lens housing": [
+      0.40082,
+      0.07424,
+      0.07971
+    ],
+    "Liftgate Polycarbonate lens": [
+      0.38461,
+      0.02811,
+      0.07627
+    ],
+    "Liftgate LED perimeter light guide": [
+      0.31333,
+      0.01512,
+      0.06883
+    ],
+    "Liftgate Reverse optical strip": [
+      0.22882,
+      0.01364,
+      0.03918
+    ],
+    "Quarter Lens housing": [
+      0.22059,
+      0.20004,
+      0.13863
+    ],
+    "Quarter Polycarbonate lens": [
+      0.21074,
+      0.14636,
+      0.13311
+    ],
+    "Quarter LED perimeter light guide": [
+      0.176,
+      0.11881,
+      0.11502
+    ],
+    "Quarter Reverse optical strip": [
+      0.09101,
+      0.06328,
+      0.07079
+    ]
+  }
+}

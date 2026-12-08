@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"source":"https://kartaview.org/details/1278559/4531","name":"Parapet jos din piatră","fov_deg":54,"road_camera":true,"wall":{"start_m":70797,"end_m":70843,"side":-1,"height_m":0.65,"setback_m":0.25,"taper":2.5}},
+    {"source":"https://kartaview.org/details/1278559/3891","name":"Lisă galben-negru la lizieră","fov_deg":54,"road_camera":true,"rail":{"start_m":85957,"end_m":85994,"side":-1,"finish":1}},
+    {"source":"https://kartaview.org/details/1278559/3321","name":"Panouri de curbă înaintea podețului","fov_deg":54,"road_camera":true,"chevrons":{"stations_m":[101647,101635],"side":-1}},
+    {"source":"https://kartaview.org/details/1278559/3056","name":"Iarbă alpină sub lizieră","fov_deg":54,"road_camera":true,"terrain":{"center_xz":[1680,2521],"radius_m":[155,150],"mix":[0.50,0.18]}},
+    {"source":"https://kartaview.org/details/1278559/2843","name":"Zid de zidărie pe versantul alpin","fov_deg":54,"road_camera":true,"wall":{"start_m":112433,"end_m":112510,"side":-1,"height_m":2.15,"setback_m":0.65,"taper":8}},
+    {"source":"https://kartaview.org/details/1278559/2547","name":"Grohotiș în contraplanul serpentinei","fov_deg":54,"road_camera":true,"pitch_deg":13,"sun_uv":[0.48,0.215],"terrain":{"center_xz":[205,-529],"radius_m":[105,85],"mix":[0.0,0.72]}},
+    {"source":"https://kartaview.org/details/1278559/2343","name":"Parapet cu alternanță roșu-alb","fov_deg":54,"road_camera":true,"balustrade":{"start_m":123945,"end_m":123996,"side":-1}},
+    {"source":"https://kartaview.org/details/1278559/2136","name":"Galerie de avalanșă cu coloane pe vale","fov_deg":54,"road_camera":true,"camera_station_m":129050,"camera_route_direction":-1,"gallery":{"start_m":129018.659,"end_m":129055.295,"valley_side":-1,"way_id":336078254}},
+    {"source":"https://kartaview.org/details/1278559/1706","name":"Gard de hotar și asfalt la intrarea în zona construită","fov_deg":54,"road_camera":true,"road":[140825,140957,1.10,0.80],"fence":{"start_m":140848,"end_m":140893,"side":-1,"setback_m":3.0}},
+    {"source":"https://kartaview.org/details/1278559/1488","name":"Asfalt uzat și margini prăfuite în câmpie","fov_deg":54,"road_camera":true,"road":[147403,147615,1.20,0.62],"terrain":{"center_xz":[-2533,-15292],"radius_m":[115,185],"mix":[0.55,0]}}
+  ]
+}
+
+
+

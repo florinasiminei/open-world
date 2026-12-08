@@ -1,0 +1,20 @@
+{
+  "objects": {
+    "Curved safety glass": [
+      1.44065,
+      0.83209,
+      0.44295
+    ],
+    "Perimeter weather seal": [
+      1.45142,
+      0.83987,
+      0.45044
+    ]
+  },
+  "pane_extents_m": [
+    1.44065,
+    0.83209,
+    0.44295
+  ],
+  "model_thickness_m": 0.0045
+}

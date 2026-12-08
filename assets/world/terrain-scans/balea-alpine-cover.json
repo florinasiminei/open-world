@@ -1,0 +1,32 @@
+{
+  "origin_east_north": [
+    313913.0,
+    5052930.0
+  ],
+  "projected_crs": "EPSG:32635",
+  "bounds_m": [
+    -1020.0,
+    -2900.0,
+    2370.0,
+    3670.0
+  ],
+  "resolution_m": 10.0,
+  "channels": [
+    "bare_sparse",
+    "shrubland",
+    "tree_cover"
+  ],
+  "alpha": "worldcover_class",
+  "source": "ESA WorldCover 2021 v200, CC BY 4.0, doi:10.5281/zenodo.7254221",
+  "source_tiles": [
+    "WorldCover-N45E024.tif"
+  ],
+  "station_range_m": [
+    116301.88,
+    122747.69
+  ],
+  "origin_utm35n": [
+    313913.0,
+    5052930.0
+  ]
+}

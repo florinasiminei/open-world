@@ -1,0 +1,16 @@
+{
+  "road_tone_m": [119460.0, 120090.0],
+  "talus_center_xz": [156.0, -554.0],
+  "talus_radius_m": [185.0, 135.0],
+  "retaining_walls": [
+    {
+      "start_m": 119603.0,
+      "end_m": 119657.0,
+      "side": -1.0,
+      "height_m": 2.45,
+      "source": "https://kartaview.org/details/1278559/2540"
+    }
+  ],
+  "references": ["https://kartaview.org/details/1278559/2540", "https://kartaview.org/details/1278559/2547"],
+  "placement": "Visual estimates registered to the existing DN7C axis and projected sector origin."
+}

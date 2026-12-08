@@ -1,0 +1,39 @@
+config_version=5
+
+[application]
+config/name="OpenGlobe"
+run/main_scene="res://native/transfagarasan/drive.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+
+[audio]
+driver/enable_input=true
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=2560
+window/size/window_height_override=1440
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+3d/physics_engine="Jolt Physics"
+common/physics_ticks_per_second=120
+common/max_physics_steps_per_frame=12
+
+[rendering]
+environment/subsurface_scattering/subsurface_scattering_quality=2
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="gl_compatibility"
+rendering_device/driver.windows="vulkan"
+limits/global_shader_variables/buffer_size=131072
+scaling_3d/scale=1.0
+environment/screen_space_reflection/half_size=true
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/default_filters/anisotropic_filtering_level=4
+anti_aliasing/quality/msaa_3d=1
+
+[importer_defaults]
+wavefront_obj={
+"force_disable_mesh_compression": true
+}

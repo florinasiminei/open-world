@@ -1,0 +1,19 @@
+{
+  "width": 1280,
+  "height": 720,
+  "settle_frames": 20,
+  "views": [
+    {"id":"01-coronament-vest","kind":"free","station_m":61330,"camera_gps":[45.366213,24.628966,836.2],"target_gps":[45.36640,24.63118,829],"fov_deg":40,"hour":14.6,"reference":"https://commons.wikimedia.org/wiki/File:Barrage_Vidraru-Top.jpg","local":"8e64ec8633be.jpg","pose":"GPS documentat, câmp vizual estimat pentru panorama compusă"},
+    {"id":"02-lac-din-coronament","kind":"free","station_m":61505,"camera_gps":[45.36655889,24.63147611,836.1],"target_gps":[45.3850,24.6303,859.0],"fov_deg":41,"hour":17.4,"reference":"https://commons.wikimedia.org/wiki/File:RO_AG_Vidraru_lake_evening.jpg","local":"ac44aeba8a9f.jpg","pose":"GPS documentat, axa fotografică spre nord"},
+    {"id":"03-lac-din-est","kind":"free","station_m":61625,"camera_gps":[45.36669,24.63304,839.5],"target_gps":[45.3804,24.6258,842.0],"fov_deg":47,"hour":14.2,"reference":"https://commons.wikimedia.org/wiki/File:VidraruLac.JPG","local":"9d39480eef03.jpg","pose":"GPS documentat, axa și înălțimea estimate"},
+    {"id":"04-drona-aval","kind":"free","station_m":61450,"camera_gps":[45.36288,24.63135,1005],"target_gps":[45.36705,24.6300,823],"fov_deg":51,"hour":14.3,"reference":"https://thedocs.worldbank.org/en/doc/775236874ec080aa9a5ffbb930b2ca2d-0340012025/original/World-Bank-Treasury-Romania-Sovereign-Green-Bond-Case-Study-2025.pdf#page=40","pose":"Reconstrucție din poziția barajului și direcția văii; drona nu are o poziție publicată"},
+    {"id":"05-drona-amonte","kind":"free","station_m":61450,"camera_gps":[45.36965,24.6302,986],"target_gps":[45.36577,24.63075,796],"fov_deg":48,"hour":15.1,"reference":"https://photocontest.smithsonianmag.com/photocontest/detail/vidraru-dam/","pose":"Cadru de inspecție aeriană; poziție estimată după axa lacului"},
+    {"id":"06-racord-apa","kind":"free","station_m":61455,"camera_gps":[45.36666,24.63043,912],"target_gps":[45.36648,24.63042,829],"fov_deg":69,"hour":13.6,"check_vidraru_contact":true,"pose":"Cadru tehnic independent pentru contactul apei la beton și la capete"},
+    {"id":"07-panorama-de-pe-est","kind":"free","station_m":61584,"camera_gps":[45.365949,24.632376,857],"target_gps":[45.37005,24.62888,846],"fov_deg":52,"hour":13.9,"season":1,"reference":"https://commons.wikimedia.org/wiki/File:Panoramă_Barajul_și_Lacul_Vidraru.jpg","commons":"07f19bb735c0","pose":"Panoramă compusă din șapte cadre; poziția GPS și direcția generală sunt ancorate în lac și baraj"},
+    {"id":"08-barajul-din-amonte-in-ploaie","kind":"free","station_m":61528,"camera_gps":[45.36693,24.63245,866],"target_gps":[45.36616,24.63003,825],"fov_deg":48,"hour":14,"season":2,"precipitation":true,"inspection_visibility":7,"reference":"https://commons.wikimedia.org/wiki/File:Pohled_na_přehradu_od_sochy_Promethea.JPG","commons":"b47bfc96abaa","pose":"Cameră ridicată în zona belvederii, orientată după axa coronamentului; variantă umedă cu ceață redusă pentru inspecția materialului"},
+    {"id":"09-primavara","kind":"free","station_m":61584,"camera_gps":[45.365949,24.632376,857],"target_gps":[45.37005,24.62888,846],"fov_deg":52,"hour":13.9,"season":0,"pose":"Aceeași perspectivă ca panorama estică, lumină de primăvară"},
+    {"id":"10-toamna","kind":"free","station_m":61584,"camera_gps":[45.365949,24.632376,857],"target_gps":[45.37005,24.62888,846],"fov_deg":52,"hour":13.9,"season":2,"pose":"Aceeași perspectivă ca panorama estică, lumină de toamnă"},
+    {"id":"11-iarna","kind":"free","station_m":61584,"camera_gps":[45.365949,24.632376,857],"target_gps":[45.37005,24.62888,846],"fov_deg":52,"hour":13.9,"season":3,"pose":"Aceeași perspectivă ca panorama estică, cu zăpadă la sol și vizibilitate bună"},
+    {"id":"12-ninsoare","kind":"free","station_m":61584,"camera_gps":[45.365949,24.632376,857],"target_gps":[45.37005,24.62888,846],"fov_deg":52,"hour":13.9,"season":3,"precipitation":true,"pose":"Aceeași perspectivă ca panorama estică, în ninsoare"}
+  ]
+}

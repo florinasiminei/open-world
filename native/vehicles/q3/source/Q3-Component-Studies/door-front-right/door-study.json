@@ -1,0 +1,19 @@
+{
+  "axes": "depth X, longitudinal Y, height Z",
+  "door": "front-right",
+  "assembly_extents_m": [
+    0.333,
+    1.18175,
+    1.24178
+  ],
+  "pane_extents_m": [
+    0.16316,
+    0.90307,
+    0.35517
+  ],
+  "glass_nominal_thickness_m": 0.004,
+  "outer_skin_nominal_thickness_m": 0.0012,
+  "mesh_objects": 22,
+  "hinge_test_degrees": 35,
+  "pane_test_point_travel_m": 0.6338
+}

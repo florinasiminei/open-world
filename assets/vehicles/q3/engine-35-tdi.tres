@@ -1,0 +1,8 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://vehicles/engine_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"35_tdi"
+label = "35 TDI · 110 kW"

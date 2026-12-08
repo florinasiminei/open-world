@@ -1,0 +1,23 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://vehicle_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+model_name = "Audi Q3 F3 35 TDI S tronic"
+wheel_radius_m = 0.356
+wheel_width_m = 0.215
+wheelbase_m = 2.678
+front_track_m = 1.584
+rear_track_m = 1.576
+asphalt_max_mps = 56.39
+steering_limit_degrees = 31.651
+mass_kg = 1655.0
+peak_torque_nm = 360.0
+peak_power_w = 110000.0
+peak_power_rpm = 3000.0
+torque_plateau_from_rpm = 1600.0
+torque_plateau_to_rpm = 2750.0
+overall_ratios = PackedFloat32Array(17.224, 10.084, 6.150, 4.279, 3.258, 2.648, 2.057)
+reverse_ratio = 13.958
+drag_area_m2 = 0.8052
